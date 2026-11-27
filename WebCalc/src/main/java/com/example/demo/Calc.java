@@ -13,6 +13,7 @@ public class Calc {
 			return a+b;
 		}
 		if(type.equals("sub")) {
+			System.out.println("substract");
 			return a-b;
 		}
 		if(type.equals("mul")) {
