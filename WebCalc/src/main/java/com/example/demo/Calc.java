@@ -10,6 +10,7 @@ public class Calc {
 	@GetMapping("calc/{type}/{a}/{b}")
 	public int calculation(@PathVariable String type,@PathVariable int a,@PathVariable int b) {
 		if(type.equals("add")) {
+			System.out.println("adding");
 			return a+b;
 		}
 		if(type.equals("sub")) {
@@ -21,7 +22,7 @@ public class Calc {
 		if(type.equals("div")) {
 			return a/b;
 		}
-		return null;
+		return 0;
 	}
 
 }
