@@ -23,7 +23,7 @@ public class Calc {
 		if(type.equals("div")) {
 			return a/b;
 		}
-		return 0;
+		return 100;
 	}
 
 }
