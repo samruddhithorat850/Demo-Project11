@@ -18,6 +18,7 @@ public class Calc {
 			return a-b;
 		}
 		if(type.equals("mul")) {
+			System.out.println("multiplying");
 			return a*b;
 		}
 		if(type.equals("div")) {
