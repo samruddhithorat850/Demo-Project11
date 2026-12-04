@@ -26,7 +26,7 @@ public class Calc {
 			System.out.println(("division"));
 			return a/b;
 		}
-		return 5500;
+		return 500;
 	}
 
 }
