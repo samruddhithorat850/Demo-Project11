@@ -9,12 +9,12 @@ public class Calc {
 	
 	@GetMapping("calc/{type}/{a}/{b}")
 	public int calculation(@PathVariable String type,@PathVariable int a,@PathVariable int b) {
-		if(type.equals("add")) {
+		if(type.equals("addition")) {
 			System.out.println("Calculation calculation...");
 			System.out.println("adding");
 			return a+b;
 		}
-		if(type.equals("sub")) {
+		if(type.equals("substraction")) {
 			System.out.println("substract");
 			return a-b;
 		}
